@@ -1,0 +1,51 @@
+{
+  "agent": {
+    "fonction": "lrk",
+    "nom": "fjrk",
+    "prenom": "lgpr",
+    "service": "Scolarite"
+  },
+  "exporteLe": "2026-12-28T21:16:31Z",
+  "format": "uin-campus",
+  "generateurMatricules": {
+    "annee": 2026,
+    "dernierNumero": 2
+  },
+  "promotion": {
+    "etudiants": [
+      {
+        "matricule": "UIN-2026-002",
+        "nom": "MMOK",
+        "prenom": "LKJ",
+        "resultats": [
+          {
+            "note": 12.0,
+            "ue": "321"
+          }
+        ]
+      }
+    ],
+    "nom": "pl"
+  },
+  "responsable": {
+    "grade": 0,
+    "nom": "qssq",
+    "prenom": "qd",
+    "specialite": "lfkjg"
+  },
+  "semestre": {
+    "libelle": "1",
+    "ues": [
+      {
+        "code": "321",
+        "coefficient": 2.0,
+        "credits": 2,
+        "evaluation": {
+          "type": "examen-seul"
+        },
+        "intitule": "1"
+      }
+    ]
+  },
+  "version": 1
+}

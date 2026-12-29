@@ -1,0 +1,9 @@
+build/
+build-*/
+*.o
+*.a
+*.out
+*.bak
+*.bak2
+.vscode/
+.idea/
